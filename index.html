@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Luvv ❤️</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:linear-gradient(145deg,#170b20,#39152e,#702b50);
+ color:white;font-family:Georgia,serif;
+ text-align:center;min-height:100vh;
+ overflow-x:hidden;
+}
+section{padding:75px 20px}
+h1{font-size:clamp(36px,8vw,65px);color:#ffd2e5}
+h2{color:#ffc2dc;margin-bottom:20px}
+p{line-height:1.9;color:#f9dce9;font-size:17px}
+.hero{min-height:100vh;display:flex;flex-direction:column;
+justify-content:center;align-items:center}
+.heart{font-size:65px;animation:pulse 1.3s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+button{
+ border:1px solid #ffb6d2;background:#ed8db4;
+ color:#351027;padding:15px 28px;border-radius:30px;
+ font-size:16px;margin-top:25px;cursor:pointer;
+}
+button:hover{background:#ffd4e5;transform:scale(1.05)}
+.card{
+ max-width:600px;margin:25px auto;padding:30px;
+ background:#ffffff12;border:1px solid #ffffff35;
+ border-radius:22px;backdrop-filter:blur(8px);
+}
+.hidden{display:none}
+#surprise{margin-top:25px}
+footer{padding:35px;color:#ffc2dc}
+.floating{
+ position:fixed;bottom:-30px;pointer-events:none;
+ animation:float 7s linear infinite;opacity:.8;
+}
+@keyframes float{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+ <div class="heart">❤️</div>
+ <h1>Happy 16th Birthday</h1>
+ <h2>My Luvv ♡</h2>
+ <p>Today, the world celebrates someone incredibly special.</p>
+ <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+ Open Your Birthday Surprise 💌
+ </button>
+</section>
+
+<section id="letter">
+ <h2>A Letter For You 💗</h2>
+ <div class="card">
+ <p>
+ Happy Birthday, my love! ❤️
+ <br><br>
+ Sixteen looks beautiful on you, and I wish I could be
+ there to celebrate this special day beside you.
+ Even though we haven't met in person yet, you've
+ become such a beautiful part of my world.
+ <br><br>
+ I wish I could see your smile today, hold your hand,
+ and remind you just how special you are.
+ Until that day comes, I'll keep loving you through
+ every message, every call and every little moment
+ we share.
+ <br><br>
+ May this new chapter bring you endless happiness,
+ beautiful memories and everything your heart wishes for.
+ <br><br>
+ I hope one day we get to celebrate your birthday
+ together, creating memories instead of imagining them.
+ <br><br>
+ I love you endlessly, my birthday princess. ❤️
+ </p>
+ </div>
+</section>
+
+<section>
+ <h2>A Little Surprise 🎁</h2>
+ <p>There's something waiting just for you...</p>
+ <button onclick="reveal()">Open Your Gift 🎀</button>
+ <div id="surprise" class="card hidden">
+  <div style="font-size:55px">💝</div>
+  <h2>My Favourite Person</h2>
+  <p>
+  If I could make one birthday wish for myself,
+  it would be to meet you someday and celebrate
+  all the birthdays waiting ahead of us.
+  <br><br>
+  Here's to you, my luvv. Always and forever. ❤️
+  </p>
+ </div>
+</section>
+
+<section>
+ <h2>One Day... 🌙</h2>
+ <div class="card">
+  <p>
+  One day, no screens between us.<br>
+  No distance to worry about.<br>
+  Just you and me, making memories
+  we've dreamed about. ❤️
+  </p>
+ </div>
+ <h1>Forever Yours ♡</h1>
+</section>
+
+<footer>
+ Made with endless love ❤️<br>
+ Happy Birthday, My Luvv!
+</footer>
+
+<script>
+function reveal(){
+ document.getElementById('surprise').classList.remove('hidden');
+ document.getElementById('surprise').scrollIntoView({behavior:'smooth'});
+}
+function heart(){
+ const el=document.createElement('div');
+ el.className='floating';
+ el.innerHTML=['❤️','💗','💕','✨','🌸'][Math.floor(Math.random()*5)];
+ el.style.left=Math.random()*100+'vw';
+ el.style.fontSize=(15+Math.random()*22)+'px';
+ document.body.appendChild(el);
+ setTimeout(()=>el.remove(),7000);
+}
+setInterval(heart,500);
+</script>
+</body>
+</html>
